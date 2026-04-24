@@ -1,26 +1,36 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+    /* Premium, organic "Indonesia" palette */
+    --background: 44 45% 97%; /* sandy white */
+    --foreground: 210 30% 12%;
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+    --card: 0 0% 100%;
+    --card-foreground: 210 30% 12%;
+
+    --primary: 159 40% 26%; /* nature green */
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 199 64% 35%; /* ocean blue */
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 210 25% 92%;
+    --muted-foreground: 210 14% 38%;
+
+    --accent: 34 55% 88%;
+    --accent-foreground: 210 30% 12%;
+
+    --border: 210 18% 86%;
+    --input: 210 18% 86%;
+    --ring: 159 40% 26%;
+
+    --radius: 1rem;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
 }
